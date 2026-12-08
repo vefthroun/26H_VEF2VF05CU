@@ -3,7 +3,7 @@
 - 25% af heildareinkunn
 - **Lykilmatsþáttur**
 - Viðfangsefni: Allt námsefni
-- Nemendur kynna verkefni sín í síðustu viku spannar
+- Nemendur skila inn verklýsingu með lokaverkefninu
 
 ---
 
@@ -69,7 +69,7 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
 
 ---
 
-### Kynning á lokaverkefni, verkefnaskýrsla.
+### Verkefnaskýrsla.
 
 1. Nemendur skila verkefnaskýrslu um lokaverkefnið:
    * Hvaða efni var valið og úttskýrið í stuttu máli skipulagið sem þú ert með í vefnum og leiðakerfi.
