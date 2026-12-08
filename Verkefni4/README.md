@@ -73,7 +73,7 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
 
 1. Nemendur skila verkefnaskýrslu um lokaverkefnið:
    * Útskýrið í stuttu máli hvernig skipulag þið eruð með í vefnum og leiðakerfi.
-   * Hvaða **API'' er notaður og til hvers endapunktar (_endpoints_) eru notaðir.
+   * Hvaða **API** er notaður og til hvers endapunktar (_endpoints_) eru notaðir.
      * Td. hvað er hægt að leita að, hvað geta notendur náð í að eigin vali.
    * Hvaða nýungar eru í vefnum umfram kröfulista lokaverkefnisins
    - **Ef nemandi getur ekki gert grein fyrir kóða sínum, útskýrt útfærslu eða virkni þá er sú virkni tekin út og lokaverkefnið metið út frá þeirri stöðu**
