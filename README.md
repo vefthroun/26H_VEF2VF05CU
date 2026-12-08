@@ -35,14 +35,15 @@
     * JSON skráarvinnsla (5%)
     * Stöðupróf 3  (10%)
 1. Próf úr verkefnum 1, 2 og 3 - **Lykilmatsþáttur 25%**  
-1. Lokaverkefni.  Nemendur kynna / verja verkefni - **Lykilmatsþáttur 25%**  
-   <details>
-     <summary><strong>Matsþættir kynningar</strong></summary>
-     <ul>
-      <li>Virkni vefsins - almenn lýsing</li>
-      <li>Api virkni - endapunktar og þáttun</li>
-      <li> Umsjónarkerfi notenda - almenn lýsing</li>
-     <li>Lýsing á virkni kóðans í Flask forritinu</li>
-     <li>Lýsing á virkni Jinja sniðmátsins </li>
-     <li>Nýungar, almenn lýsing á hvað er notað umfram grunnkröfur</li>
-   </details>
+1. Lokaverkefni. **Lykilmatsþáttur 25%**  
+    * Nemendur skila inn verklýsingu með lokaverkefninu
+    <details>
+        <summary><strong>Matsþættir verklýsingar</strong></summary>
+        <ul>
+        <li>Virkni vefsins - almenn lýsing</li>
+        <li>Api virkni - endapunktar og þáttun</li>
+        <li> Umsjónarkerfi notenda - almenn lýsing</li>
+        <li>Lýsing á virkni kóðans í Flask forritinu</li>
+        <li>Lýsing á virkni Jinja sniðmátsins </li>
+        <li>Nýungar, almenn lýsing á hvað er notað umfram grunnkröfur</li>
+    </details>
