@@ -52,7 +52,7 @@ Matþættir eru í verkefni 4 **í Canvas**. (_í vinnslu_)
 
    
 
-#### Nýjungar: (30%)
+### Nýjungar: (30%)
 
 Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir **valmöguleikar** í boði:
 
@@ -69,7 +69,7 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
 
 ---
 
-#### Kynning á lokaverkefni, verkefnaskýrsla.
+### Kynning á lokaverkefni, verkefnaskýrsla.
 
 1. Nemendur skila verkefnaskýrslu um lokaverkefnið:
    * Hvaða efni var valið og úttskýrið í stuttu máli skipulagið sem þú ert með í vefnum og leiðakerfi.
