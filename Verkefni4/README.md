@@ -69,10 +69,16 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
 
 ---
 
-#### Kynning á lokaverkefni
+#### Kynning á lokaverkefni, verkefnaskýrsla.
 
-1. Nemendur kynna kennara verkefni sitt, útskýra alla helstu ofangreinda virkni, eins og tími gefst. 
-   - **Ef nemandi getur ekki gert grein fyrir kóða sínum, útskýrt útfærslu eða virkni þá fær lokaverkefnið falleinkunn**  
+1. Nemendur skila verkefnaskýrslu um lokaverkefnið:
+   * Útskýrið í stuttu máli hvernig skipulag þið eruð með í vefnum og leiðakerfi.
+   * Hvaða **API'' er notaður og til hvers endapunktar (_endpoints_) eru notaðir.
+     * Td. hvað er hægt að leita að, hvað geta notendur náð í að eigin vali.
+   * Hvaða nýungar eru í vefnum umfram kröfulista lokaverkefnisins
+   - **Ef nemandi getur ekki gert grein fyrir kóða sínum, útskýrt útfærslu eða virkni þá er sú virkni tekin út og lokaverkefnið metið út frá þeirri stöðu**
+
+   > Verkefnaskýrslunni er skilað í lok spannar, 11. desember ásamt lokaverkenfinu í **Canvas**
 
 ---
 
