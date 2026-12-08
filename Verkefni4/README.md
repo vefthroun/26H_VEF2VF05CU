@@ -9,7 +9,7 @@
 
 ### Verkefnalýsing
 
-Útfærðu vef með Flask tengt áhugamáli þar sem þú notar upplýsingar frá API (_TVMAZE API er ekki í boði_) ásamt því að vera með persónulegt blogg tengt áhugamálinu. Efnisval (texti og myndir) er valfrjálst en nemendur mega ekki vera með sama API. Gert er ráð fyrir sjálfstæðum vinnubrögðum. 
+<img align="right" width="300" src="...">Útfærðu vef með Flask tengt áhugamáli þar sem þú notar upplýsingar frá API (_TVMAZE API er ekki í boði_) ásamt því að vera með persónulegt blogg tengt áhugamálinu. Efnisval (texti og myndir) er valfrjálst en nemendur mega ekki vera með sama API. Gert er ráð fyrir sjálfstæðum vinnubrögðum. 
 
 ### Listi af APIs
    
