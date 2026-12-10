@@ -55,7 +55,7 @@ Búðu til eigin kóðalausnir sem henta þínu lokaverkefni. Hér eru nokkrir *
   - [skráning á Py anywhere](py-anywhere/README.md)
 - Í stjórnborð síðu er hægt að bæta við flokkum í Tinydb gagnagrunn. (**1 stig**)
 - [Pagination in Flask: Split Your Data Into Pages](https://www.youtube.com/watch?v=U18hO1ngZEQ). (**1 stig**)
-- [WTFORM WTForms is a flexible forms validation and rendering library for Python web development.](https://flask-wtf.readthedocs.io/en/1.2.x/)  (**5%** vægi)
+- [WTFORM WTForms is a flexible forms validation and rendering library for Python web development.](https://flask-wtf.readthedocs.io/en/1.2.x/)  (**2**)
 - [CKeditor. Rich Text Editor in Flask](https://ckeditor.com/) (**1 stig**)
 - **Annað** sem nemendur skýra frá í kynningu lokverkefnis (**1 stig** fyrir hverja nýung)
 
